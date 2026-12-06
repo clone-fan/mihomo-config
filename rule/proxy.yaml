@@ -3,7 +3,8 @@
 # Format: domain (for MRS via <<: *RDM)
 # Syntax: example.com exact; +.example.com suffix
 payload:
-  - +.upos-sz-mirrorcosov.bilivideo.com
+  - +.comm.res.easebar.com
+  - +.tp1.adjykj.com
 - +.0xpsyche.me
 - +.1e100cdn.net
 - +.42w.shop
@@ -140,6 +141,7 @@ payload:
 - +.ultrarouter.org
 - +.umami.re0.me
 - +.unisvg.com
+- +.upos-sz-mirrorcosov.bilivideo.com
 - +.useforall.com
 - +.user.catai.wiki
 - +.v2.langge.uk
