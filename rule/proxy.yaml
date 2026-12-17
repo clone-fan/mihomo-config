@@ -3,8 +3,9 @@
 # Format: domain (for MRS via <<: *RDM)
 # Syntax: example.com exact; +.example.com suffix
 payload:
-  - +.cache.ott.fifalive.itv.cmvideo.cn
-  - +.img.cqkgy.com
+  - +.api-dc-prod-007.cyou
+  - +.api-dc2-prod-07.cyou
+  - +.dongpian17.com
 - +.0xpsyche.me
 - +.1e100cdn.net
 - +.42w.shop
@@ -45,6 +46,7 @@ payload:
 - +.btdcwd.0kjzpnf.app
 - +.byd.skin
 - +.c.v155p.com
+- +.cache.ott.fifalive.itv.cmvideo.cn
 - +.catai.wiki
 - +.cdn.smartlink.intlgame.com
 - +.cdn.staticstack.net
@@ -90,6 +92,7 @@ payload:
 - +.huangguoai.com
 - +.iconify.design
 - +.images.metahub.space
+- +.img.cqkgy.com
 - +.imgccc.com
 - +.imoto-str.ane-h.xyz
 - +.inggairav0.work
